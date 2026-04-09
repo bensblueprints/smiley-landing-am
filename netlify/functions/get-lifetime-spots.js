@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/get-lifetime-spots.js","path":"/netlify/functions/get-lifetime-spots.js","sha":"8cc5a38f1a210f4c19b1dddb568d412c7fe40972","mime_type":"application/javascript","size":2016,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}

@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/create-airwallex-payment.js","path":"/netlify/functions/create-airwallex-payment.js","sha":"1f26b14305c503f3be8bb550b7b0ee048bd6cd52","mime_type":"application/javascript","size":4974,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}

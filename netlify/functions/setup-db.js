@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/setup-db.js","path":"/netlify/functions/setup-db.js","sha":"98337fdbafd588cfd0e2f3b91862ab19691ac241","mime_type":"application/javascript","size":4571,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}

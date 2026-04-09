@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/auth-login.js","path":"/netlify/functions/auth-login.js","sha":"888cd2838ab0f81ee37e0bb3beca1877881c6306","mime_type":"application/javascript","size":2681,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}

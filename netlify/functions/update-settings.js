@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/update-settings.js","path":"/netlify/functions/update-settings.js","sha":"ff0b92408448ee3bf9dbbd6598a60c7615863cc5","mime_type":"application/javascript","size":6171,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}

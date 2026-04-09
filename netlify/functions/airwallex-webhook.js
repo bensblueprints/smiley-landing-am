@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/airwallex-webhook.js","path":"/netlify/functions/airwallex-webhook.js","sha":"584bcefd587ee52ea1f0c855e0887308610cd840","mime_type":"application/javascript","size":7352,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}

@@ -1,0 +1,1 @@
+{"id":"/netlify/functions/trial-signup-v2.js","path":"/netlify/functions/trial-signup-v2.js","sha":"422bd2023e9c6db295a55b9bc644bf12dd5af384","mime_type":"application/javascript","size":8140,"site_id":"9fb990f3-aef3-42b6-840e-d091c312b997","deploy_id":"6985f4ff5831efcabbdf51e7"}
